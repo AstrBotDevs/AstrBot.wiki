@@ -8,3 +8,5 @@ python main.py -replit
 指令运行。
 
 如果要使用qq平台，则需要自己配置。go-cqhttp放在目录下了。
+
+> 注意：部署成功后，需要使用uptime等工具每隔3-4分钟ping一次replit生成的链接
