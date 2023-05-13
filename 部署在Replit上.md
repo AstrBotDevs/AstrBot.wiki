@@ -1,3 +1,5 @@
+> 暂时出现问题，暂时不维护
+
 https://replit.com/@Soulter/QQChannelChatGPT?v=1
 
 先去QQChannelChatGPT/configs/config.yaml配置，然后使用
