@@ -53,10 +53,11 @@ rev_ChatGPT:
 
 ## 2. Claude、HuggingChat、Bard
 
-> 需要在聊天区内对机器人发送`plugin i https://github.com/Soulter/LLMS`来安装LLMs插件。
+> 对于Claude，需要美国或者英国的梯子；对于HuggingChat，需要梯子；对于Bard，需要梯子
 
-安装完成之后，发送`llm`查看细节。
+> 对于上述三种语言模型，都需要一个清醒的大脑
 
+在聊天区内对机器人发送`plugin i https://github.com/Soulter/LLMS`来安装LLMs插件，安装完成之后，发送`llm`查看细节。
 
 如何获取 Claude、Bard 的Cookie？ / 如何注册HuggingChat？ 
 1. Claude：https://github.com/KoushikNavuluri/Claude-API
