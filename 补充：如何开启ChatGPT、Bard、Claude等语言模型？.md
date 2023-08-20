@@ -28,7 +28,7 @@ openai:
   api_base: none
   # 这里是GPT配置，语言模型默认使用gpt-3.5-turbo
   chatGPTConfigs:
-    model: gpt-3.5-turbo
+    model: gpt-3.5-turbo # 这里可以是gpt-4，前提是你的账号有gpt-4的api权限
     max_tokens: 3000
     temperature: 0.9
     top_p: 1
@@ -50,6 +50,16 @@ rev_ChatGPT:
     - access_token: 这里填写你刚刚复制的access_token。
     - access_token: 这里填写你刚刚复制的access_token，支持多个，如果只有一个就把这一行删了
 ```
+
+注意：默认是gpt-3.5。如果您是Plus账户，想用插件、网页搜索能力和gpt-4，请**先确保机器人程序是最新版本（使用update latest r指令更新并重启程序）**，然后找到并打开`cmd_config.json`，如果您是最新版本，那么会看到如下四个字段：
+```json
+    "rev_chatgpt_model": "",   // 可选。可以填gpt-4-browsing, text-davinci-002-render-sha, gpt-4, gpt-4-plugins，为空时默认是3.5
+    "rev_chatgpt_plugin_ids": [], // 可选。插件的id。如["plugin-d1d6eb04-3375-40aa-940a-c2fc57ce0f51"]则使用wolfram Alpha
+    "rev_chatgpt_PUID": "", // 可选。只有当你有Plus账户时必填
+    "rev_chatgpt_unverified_plugin_domains": [] // 可选。未经验证的插件
+```
+
+
 
 ## 2. Claude、HuggingChat、Bard
 
