@@ -17,7 +17,7 @@
 > 至少需要：
 > 1. 一个OpenAI账号
 > 2. 一个稳定的国外梯子
-> 3. 一个清醒、聪明的大脑
+> 3. 清醒的思维
 
 **如果您有OpenAI API Key**，可以在`QQChannelChatGPT/configs/config.yaml`下约86行处找到：
 ```yaml
@@ -65,7 +65,7 @@ rev_ChatGPT:
 
 > 对于Claude，需要美国或者英国的梯子；对于HuggingChat，需要梯子；对于Bard，需要梯子
 
-> 对于上述三种语言模型，都需要一个清醒的大脑
+> 对于上述三种语言模型，都需要清醒的思维
 
 在聊天区内对机器人发送`plugin i https://github.com/Soulter/LLMS`来安装LLMs插件，安装完成之后，发送`llm`查看细节。
 
