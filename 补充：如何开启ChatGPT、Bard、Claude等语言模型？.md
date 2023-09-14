@@ -8,6 +8,7 @@
 - Claude模型（免费，由[LLMs插件](https://github.com/Soulter/LLMS)支持）
 - HuggingChat模型（免费，由[LLMs插件](https://github.com/Soulter/LLMS)支持）
 - Google Bard（免费，由[LLMs插件](https://github.com/Soulter/LLMS)支持）
+- 任何与OpenAI ChatGPT接口一致的第三方语言模型服务
 
 
 # 获取并填写
@@ -18,6 +19,8 @@
 > 1. 一个OpenAI账号
 > 2. 一个稳定的国外梯子
 > 3. 清醒的思维
+
+### 官方ChatGPT
 
 **如果您有OpenAI API Key**，可以在`QQChannelChatGPT/configs/config.yaml`下约86行处找到：
 ```yaml
@@ -37,6 +40,7 @@ openai:
     
   total_tokens_limit: 5000
 ```
+### 逆向ChatGPT
 
 **如果您没有OpenAI API Key**，可以在[此处](https://chat.openai.com/api/auth/session)获得您OpenAI账号下的`session_token`，找到session_token那一段，然后复制双引号内的内容：
 <img width="1277" alt="image" src="https://github.com/Soulter/QQChannelChatGPT/assets/37870767/4d11196c-0426-4ba5-8933-a5984df9a3a0">
@@ -58,6 +62,32 @@ rev_ChatGPT:
     "rev_chatgpt_PUID": "", // 可选。只有当你有Plus账户时必填
     "rev_chatgpt_unverified_plugin_domains": [] // 可选。未经验证的插件
 ```
+
+### 免费ChatGPT
+
+当然，你也可以使用完全免费的OpenAI ChatGPT，由https://github.com/chatanywhere/GPT_API_free提供支持。
+打开这个链接，然后点击**申请免费内测**，就可以得到一个免费的第三方key，把它复制下来。
+
+在`QQChannelChatGPT/configs/config.yaml`下约86行处找到：
+```yaml
+openai:
+  key: 
+    - 这里填写刚刚复制的key
+  api_base: https://api.chatanywhere.com.cn # 无需梯子
+  chatGPTConfigs:
+    model: gpt-3.5-turbo # 如果申请的是免费内测key，那么只能用gpt-3.5-turbo
+    max_tokens: 3000
+    temperature: 0.9
+    top_p: 1
+    frequency_penalty: 0
+    presence_penalty: 0
+  total_tokens_limit: 5000
+```
+如果文件夹下有`chatgpt_key_record`，将其删除再重启即可。
+
+有经济能力可以支持一下https://github.com/chatanywhere/GPT_API_free 购买低价key，获得更多模型。
+
+Enjoy~
 
 
 
