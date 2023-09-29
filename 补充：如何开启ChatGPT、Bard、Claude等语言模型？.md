@@ -18,7 +18,6 @@
 > 至少需要：
 > 1. 一个OpenAI账号
 > 2. 一个稳定的国外梯子
-> 3. 清醒的思维
 
 ### 官方ChatGPT
 
@@ -63,6 +62,8 @@ rev_ChatGPT:
     "rev_chatgpt_unverified_plugin_domains": [] // 可选。未经验证的插件
 ```
 
+⚠ 2023/09/29：默认启动已不能正常使用，需要在`cmd_config.json`修改`CHATGPT_BASE_URL`的值为自己搭建的bypass服务器链接，可以使用我自建的。详情请加QQ群`322154837`
+
 ### 免费ChatGPT
 
 当然，你也可以使用完全免费的OpenAI ChatGPT，由https://github.com/chatanywhere/GPT_API_free提供支持。
@@ -94,8 +95,6 @@ Enjoy~
 ## 2. Claude、HuggingChat、Bard
 
 > 对于Claude，需要美国或者英国的梯子；对于HuggingChat，需要梯子；对于Bard，需要梯子
-
-> 对于上述三种语言模型，都需要清醒的思维
 
 在聊天区内对机器人发送`plugin i https://github.com/Soulter/LLMS`来安装LLMs插件，安装完成之后，发送`llm`查看细节。
 
