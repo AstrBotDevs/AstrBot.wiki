@@ -66,7 +66,7 @@ rev_ChatGPT:
 
 ### 免费ChatGPT
 
-当然，你也可以使用完全免费的OpenAI ChatGPT，由https://github.com/chatanywhere/GPT_API_free提供支持。
+当然，你也可以使用完全免费的OpenAI ChatGPT，由 https://github.com/chatanywhere/GPT_API_free 提供支持。
 打开这个链接，然后点击**申请免费内测**，就可以得到一个免费的第三方key，把它复制下来。
 
 在`QQChannelChatGPT/configs/config.yaml`下约86行处找到：
