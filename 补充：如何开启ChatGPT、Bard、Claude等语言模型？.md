@@ -62,7 +62,7 @@ rev_ChatGPT:
     "rev_chatgpt_unverified_plugin_domains": [] // 可选。未经验证的插件
 ```
 
-⚠ 2023/09/29：默认启动已不能正常使用，需要在`cmd_config.json`修改`CHATGPT_BASE_URL`的值为自己搭建的bypass服务器链接，可以使用我自建的。详情请加QQ群`322154837`
+⚠ 2023/09/29：默认启动已不能正常使用，需要在`cmd_config.json`修改`CHATGPT_BASE_URL`的值为自己搭建的 bypass 服务器链接，或者可以使用我自建的，链接详情请加QQ群`322154837`
 
 ### 免费ChatGPT
 
