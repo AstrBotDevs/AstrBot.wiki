@@ -1,3 +1,5 @@
+> ⚠️ 本文档已经过时。请看 https://astrbot.soulter.top/center
+
 Welcome to the QQChannelChatGPT wiki😊
 
 本Wiki针对原文档 https://soulter.top/posts/qpdg.html
