@@ -1,3 +1,6 @@
+> 过时。请看 https://astrbot.soulter.top/center
+> 过时。请看 https://astrbot.soulter.top/center
+
 # 🌍支持的AI语言模型一览：
 - OpenAI GPT-3模型（原生支持）
 - OpenAI GPT-3.5模型（原生支持）
