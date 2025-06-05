@@ -1,4 +1,4 @@
-> ⚠️ 本文档已经过时。请看 https://astrbot.soulter.top/center
+> ⚠️ 本文档已经过时。请看 https://astrbot.app
 
 Welcome to the QQChannelChatGPT wiki😊
 
