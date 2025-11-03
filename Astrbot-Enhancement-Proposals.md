@@ -60,9 +60,7 @@ The AEP process and documentation are intended to support developers and users i
 ---
 
 **AEP editors:**  
-- Jane Dev  
-- BotMaster  
-- AstrBot Core Team
+- AstrBotDevs
 
 ---
 
