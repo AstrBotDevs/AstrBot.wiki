@@ -65,7 +65,7 @@ AEP 流程和文档旨在支持开发者与用户与 AstrBot 集成。有关详�
 ## 注释
 
 - 每个 AEP 应遵循编辑者制定的指南。
-- 要提交 AEP，请访问 [AstrBot 增强提案仓库](https://github.com/AstrBotDevs/AEPs) (*示例链接*)。
+- 要提交 AEP，请访问 [AstrBot 增强提案仓库](https://github.com/AstrBotDevs/AstrBot/wiki/Astrbot-Enhancement-Proposals)。
 - 有关流程详情，请参阅 AEP 1。
 
 ---
