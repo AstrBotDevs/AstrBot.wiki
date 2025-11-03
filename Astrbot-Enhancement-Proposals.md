@@ -50,9 +50,9 @@ The AEP process and documentation are intended to support developers and users i
 
 | Number | Title                                 | Author               | Status     | Type        |
 |--------|---------------------------------------|----------------------|------------|-------------|
-| 0      | Index of AstrBot Enhancement Proposals| The AEP Editors      | Active     | Informational|
-| 1      | Example: Plugin Registration System   | Jane Dev             | Draft      | Standards Track|
-| 2      | Example: Web Dashboard Enhancements   | AstrBot Team         | Draft      | Standards Track|
+| 0      | Index of AstrBot Enhancement Proposals| AstrBotDevs      | Active     | Informational|
+| 1      | Example: Plugin Registration System   | AstrBotDevs             | Draft      | Standards Track|
+| 2      | Example: Web Dashboard Enhancements   | AstrBotDevs       | Draft      | Standards Track|
 | ...    | ...                                   | ...                  | ...        | ...         |
 
 *(For a full list, browse the AEPs directory.)*
