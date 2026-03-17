@@ -151,9 +151,7 @@
 - others
   - [Self-host the Text-to-Image Service](en-others-self-host-t2i)
 - platform
-  - [Connect to Lagrange](en-platform-aiocqhttp-lagrange)
-  - [Using NapCat](en-platform-aiocqhttp-napcat)
-  - [others](en-platform-aiocqhttp-others)
+  - [Connect OneBot v11 Protocol Implementations](en-platform-aiocqhttp)
   - [Connect to DingTalk](en-platform-dingtalk)
   - [Connecting to Discord](en-platform-discord)
   - [Connect to KOOK](en-platform-kook)
@@ -164,7 +162,7 @@
   - [Connect QQ Official Bot](en-platform-qqofficial)
   - [Connect QQ via QQ Official Bot (Webhook)](en-platform-qqofficial-webhook)
   - [Connect QQ via QQ Official Bot (Websockets)](en-platform-qqofficial-websockets)
-  - [Connect LLTwoBot (Satori)](en-platform-satori-llonebot)
+  - [Connect to Satori Protocol](en-platform-satori-guide)
   - [Connect server-satori (Koishi)](en-platform-satori-server-satori)
   - [Connecting to Slack](en-platform-slack)
   - [Messaging Platforms](en-platform-start)

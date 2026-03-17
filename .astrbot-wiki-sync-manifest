@@ -35,9 +35,7 @@ en-faq.md
 en-index.md
 en-ospp-2025.md
 en-others-self-host-t2i.md
-en-platform-aiocqhttp-lagrange.md
-en-platform-aiocqhttp-napcat.md
-en-platform-aiocqhttp-others.md
+en-platform-aiocqhttp.md
 en-platform-dingtalk.md
 en-platform-discord.md
 en-platform-kook.md
@@ -48,7 +46,7 @@ en-platform-misskey.md
 en-platform-qqofficial-webhook.md
 en-platform-qqofficial-websockets.md
 en-platform-qqofficial.md
-en-platform-satori-llonebot.md
+en-platform-satori-guide.md
 en-platform-satori-server-satori.md
 en-platform-slack.md
 en-platform-start.md
