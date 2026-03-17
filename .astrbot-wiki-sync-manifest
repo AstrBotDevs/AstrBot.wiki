@@ -133,9 +133,7 @@ zh-ospp-2025.md
 zh-others-github-proxy.md
 zh-others-ipv6.md
 zh-others-self-host-t2i.md
-zh-platform-aiocqhttp-lagrange.md
-zh-platform-aiocqhttp-napcat.md
-zh-platform-aiocqhttp-others.md
+zh-platform-aiocqhttp.md
 zh-platform-dingtalk.md
 zh-platform-discord.md
 zh-platform-kook.md
@@ -146,7 +144,7 @@ zh-platform-misskey.md
 zh-platform-qqofficial-webhook.md
 zh-platform-qqofficial-websockets.md
 zh-platform-qqofficial.md
-zh-platform-satori-llonebot.md
+zh-platform-satori-guide.md
 zh-platform-satori-server-satori.md
 zh-platform-slack.md
 zh-platform-start.md
