@@ -67,6 +67,7 @@
   - [AstrBot 接入企业微信](zh-platform-wecom)
   - [接入企业微信智能机器人平台](zh-platform-wecom_ai_bot)
   - [AstrBot 接入微信公众平台](zh-platform-weixin-official-account)
+  - [接入个人微信](zh-platform-weixin_oc)
 - providers
   - [接入 302.AI](zh-providers-302ai)
   - [Agent 执行器](zh-providers-agent-runners)
@@ -171,6 +172,7 @@
   - [Connect AstrBot to WeCom](en-platform-wecom)
   - [Connect to WeCom AI Bot Platform](en-platform-wecom_ai_bot)
   - [Connect AstrBot to WeChat Official Account Platform](en-platform-weixin-official-account)
+  - [Connect Personal WeChat](en-platform-weixin_oc)
 - providers
   - [接入 302.AI](en-providers-302ai)
   - [Agent Runners](en-providers-agent-runners)
