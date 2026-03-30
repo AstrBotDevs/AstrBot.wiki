@@ -6,6 +6,9 @@
   - [社区](zh-community)
   - [FAQ](zh-faq)
   - [👋 I'm AstrBot](zh-what-is-astrbot)
+- community events
+  - [开源之夏 2025](zh-community-events-ospp-2025)
+  - [桐谷霁屿团队 x AstrBot 插件奖励活动](zh-community-events-tonggujiyu-astrbot-plugin-reward-program)
 - deploy
   - [在 1Panel 部署 AstrBot](zh-deploy-astrbot-1panel)
   - [在 宝塔面板 部署 AstrBot](zh-deploy-astrbot-btpanel)
@@ -40,8 +43,6 @@
   - [AstrBot 插件开发指南 🌠](zh-dev-star-plugin-new)
   - [发布插件到插件市场](zh-dev-star-plugin-publish)
   - [插件开发指南（旧）](zh-dev-star-plugin)
-- ospp
-  - [开源之夏 2025](zh-ospp-2025)
 - others
   - [自建 GitHub 加速服务](zh-others-github-proxy)
   - [IPv6支持](zh-others-ipv6)
