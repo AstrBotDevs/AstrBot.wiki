@@ -56,6 +56,8 @@ AstrBot 默认配置如下：
         "web_search": False,
         "websearch_provider": "default",
         "websearch_tavily_key": [],
+        "websearch_bocha_key": [],
+        "websearch_brave_key": [],
         "web_search_link": False,
         "display_reasoning_text": False,
         "identifier": False,
@@ -282,15 +284,26 @@ ID 白名单。填写后，将只处理所填写的 ID 发来的消息事件。�
 
 #### `provider_settings.websearch_provider`
 
-网页搜索提供商类型。默认为 `default`。目前支持 `default` 和 `tavily`。
+网页搜索提供商类型。默认为 `default`。目前支持 `default`、`tavily`、`bocha`、`baidu_ai_search`、`brave`。
 
 - `default`：能访问 Google 时效果最佳。如果 Google 访问失败，程序会依次访问 Bing, Sogo 搜索引擎。
 
 - `tavily`：使用 Tavily 搜索引擎。
+- `bocha`：使用 BoCha 搜索引擎。
+- `baidu_ai_search`：使用百度 AI Search（MCP）。
+- `brave`：使用 Brave Search API。
 
 #### `provider_settings.websearch_tavily_key`
 
 Tavily 搜索引擎的 API Key 列表。使用 `tavily` 作为网页搜索提供商时需要填写。
+
+#### `provider_settings.websearch_bocha_key`
+
+BoCha 搜索引擎的 API Key 列表。使用 `bocha` 作为网页搜索提供商时需要填写。
+
+#### `provider_settings.websearch_brave_key`
+
+Brave 搜索引擎的 API Key 列表。使用 `brave` 作为网页搜索提供商时需要填写。
 
 #### `provider_settings.web_search_link`
 
