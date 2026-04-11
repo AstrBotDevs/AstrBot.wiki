@@ -81,6 +81,7 @@ en-use-astrbot-agent-sandbox.md
 en-use-astrbot-sandbox.md
 en-use-code-interpreter.md
 en-use-command.md
+en-use-computer.md
 en-use-context-compress.md
 en-use-custom-rules.md
 en-use-function-calling.md
@@ -179,6 +180,7 @@ zh-use-agent-runner.md
 zh-use-astrbot-agent-sandbox.md
 zh-use-code-interpreter.md
 zh-use-command.md
+zh-use-computer.md
 zh-use-context-compress.md
 zh-use-custom-rules.md
 zh-use-function-calling.md
