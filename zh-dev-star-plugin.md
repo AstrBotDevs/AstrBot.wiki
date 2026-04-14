@@ -503,6 +503,96 @@ async def on_llm_resp(self, event: AstrMessageEvent, resp: LLMResponse): # 请�
 
 > 这里不能使用 yield 来发送消息。如需发送，请直接使用 `event.send()` 方法。
 
+##### Agent 开始运行时
+
+> 适用于 AstrBot 版本 > v4.23.1
+
+在 Agent 开始运行时，会触发 `on_agent_begin` 钩子。
+
+```python
+from astrbot.api.event import filter, AstrMessageEvent
+from astrbot.core.agent.run_context import ContextWrapper
+from astrbot.core.astr_agent_context import AstrAgentContext
+
+@filter.on_agent_begin()
+async def on_agent_begin(self, event: AstrMessageEvent, run_context: ContextWrapper[AstrAgentContext]): # 请注意有三个参数
+    print("Agent 开始运行")
+```
+
+> 这里不能使用 yield 来发送消息。如需发送，请直接使用 `event.send()` 方法。
+
+##### LLM 工具调用前
+
+> 适用于 AstrBot 版本 > v4.23.1
+
+在 Agent 准备调用 LLM 工具时，会触发 `on_using_llm_tool` 钩子。
+
+可以获取到 `FunctionTool` 对象和工具调用参数。
+
+```python
+from astrbot.api.event import filter, AstrMessageEvent
+from astrbot.core.agent.tool import FunctionTool
+
+@filter.on_using_llm_tool()
+async def on_using_llm_tool(
+    self,
+    event: AstrMessageEvent,
+    tool: FunctionTool,
+    tool_args: dict | None,
+):
+    print(tool.name, tool_args)
+```
+
+> 这里不能使用 yield 来发送消息。如需发送，请直接使用 `event.send()` 方法。
+
+##### LLM 工具调用后
+
+> 适用于 AstrBot 版本 > v4.23.1
+
+在 LLM 工具调用完成后，会触发 `on_llm_tool_respond` 钩子。
+
+可以获取到 `FunctionTool` 对象、工具调用参数和工具调用结果。
+
+```python
+from mcp.types import CallToolResult
+
+from astrbot.api.event import filter, AstrMessageEvent
+from astrbot.core.agent.tool import FunctionTool
+
+@filter.on_llm_tool_respond()
+async def on_llm_tool_respond(
+    self,
+    event: AstrMessageEvent,
+    tool: FunctionTool,
+    tool_args: dict | None,
+    tool_result: CallToolResult | None,
+):
+    print(tool.name, tool_args, tool_result)
+```
+
+> 这里不能使用 yield 来发送消息。如需发送，请直接使用 `event.send()` 方法。
+
+##### Agent 运行完成时
+
+> 适用于 AstrBot 版本 > v4.23.1
+
+在 Agent 运行完成后，会触发 `on_agent_done` 钩子。这个钩子会在 `on_llm_response` 之后触发。
+
+可以获取到 `LLMResponse` 对象，可以对其进行修改。
+
+```python
+from astrbot.api.event import filter, AstrMessageEvent
+from astrbot.api.provider import LLMResponse
+from astrbot.core.agent.run_context import ContextWrapper
+from astrbot.core.astr_agent_context import AstrAgentContext
+
+@filter.on_agent_done()
+async def on_agent_done(self, event: AstrMessageEvent, run_context: ContextWrapper[AstrAgentContext], resp: LLMResponse): # 请注意有四个参数
+    print(resp)
+```
+
+> 这里不能使用 yield 来发送消息。如需发送，请直接使用 `event.send()` 方法。
+
 ##### 发送消息前
 
 在发送消息前，会触发 `on_decorating_result` 钩子。
