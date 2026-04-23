@@ -108,7 +108,7 @@
   - [Agent Handsoff 与 Subagent](zh-use-subagent)
   - [统一 Webhook 模式](zh-use-unified-webhook)
   - [网页搜索](zh-use-websearch)
-  - [管理面板](zh-use-webui)
+  - [WebUI](zh-use-webui)
 
 ### English
 
@@ -215,4 +215,4 @@
   - [Agent Handoff and SubAgent](en-use-subagent)
   - [Unified Webhook Mode](en-use-unified-webhook)
   - [Web Search](en-use-websearch)
-  - [Admin Panel](en-use-webui)
+  - [WebUI](en-use-webui)
