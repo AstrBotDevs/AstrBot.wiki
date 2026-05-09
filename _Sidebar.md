@@ -139,7 +139,7 @@
 - dev
   - [AstrBot Configuration File](en-dev-astrbot-config)
   - [AstrBot HTTP API](en-dev-openapi)
-  - [开发一个平台适配器](en-dev-plugin-platform-adapter)
+  - [Developing a Platform Adapter](en-dev-plugin-platform-adapter)
   - [plugin](en-dev-plugin)
   - [AI](en-dev-star-guides-ai)
   - [开发环境准备](en-dev-star-guides-env)
@@ -182,7 +182,7 @@
   - [Connect AstrBot to WeChat Official Account Platform](en-platform-weixin-official-account)
   - [Connect Personal WeChat](en-platform-weixin_oc)
 - providers
-  - [接入 302.AI](en-providers-302ai)
+  - [Connect 302.AI](en-providers-302ai)
   - [Agent Runners](en-providers-agent-runners)
   - [Built-in Agent Runner](en-providers-agent-runners-astrbot-agent-runner)
   - [Connect to Coze](en-providers-agent-runners-coze)
@@ -195,8 +195,8 @@
   - [dify](en-providers-dify)
   - [大语言模型提供商](en-providers-llm)
   - [NewAPI](en-providers-newapi)
-  - [接入 PPIO 派欧云](en-providers-ppio)
-  - [接入 LM Studio 使用 DeepSeek-R1 等模型](en-providers-provider-lmstudio)
+  - [Connect PPIO Cloud](en-providers-ppio)
+  - [Connect LM Studio to Use DeepSeek-R1 and Other Models](en-providers-provider-lmstudio)
   - [Integrating Ollama](en-providers-provider-ollama)
   - [Connecting to SiliconFlow](en-providers-siliconflow)
   - [Connecting Model Services](en-providers-start)
