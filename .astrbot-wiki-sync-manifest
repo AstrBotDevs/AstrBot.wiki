@@ -9,6 +9,7 @@ en-deploy-astrbot-casaos.md
 en-deploy-astrbot-cli.md
 en-deploy-astrbot-community-deployment.md
 en-deploy-astrbot-compshare.md
+en-deploy-astrbot-desktop.md
 en-deploy-astrbot-docker.md
 en-deploy-astrbot-kubernetes.md
 en-deploy-astrbot-launcher.md
@@ -21,7 +22,6 @@ en-dev-openapi.md
 en-dev-plugin-platform-adapter.md
 en-dev-plugin.md
 en-dev-star-guides-ai.md
-en-dev-star-guides-env.md
 en-dev-star-guides-html-to-pic.md
 en-dev-star-guides-listen-message-event.md
 en-dev-star-guides-plugin-config.md
@@ -120,7 +120,6 @@ zh-dev-openapi.md
 zh-dev-plugin-platform-adapter.md
 zh-dev-plugin.md
 zh-dev-star-guides-ai.md
-zh-dev-star-guides-env.md
 zh-dev-star-guides-html-to-pic.md
 zh-dev-star-guides-listen-message-event.md
 zh-dev-star-guides-other.md
