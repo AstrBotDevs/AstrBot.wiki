@@ -94,6 +94,7 @@
 - use
   - [Agent 执行器](zh-use-agent-runner)
   - [Agent 沙盒环境 ⛵️](zh-use-astrbot-agent-sandbox)
+  - [CLI 指令](zh-use-cli)
   - [基于 Docker 的代码执行器](zh-use-code-interpreter)
   - [内置指令](zh-use-command)
   - [使用电脑能力](zh-use-computer)
@@ -204,6 +205,7 @@
   - [Agent Runner](en-use-agent-runner)
   - [Agent Sandbox Environment ⛵️](en-use-astrbot-agent-sandbox)
   - [astrbot sandbox](en-use-astrbot-sandbox)
+  - [CLI Commands](en-use-cli)
   - [Docker-based Code Interpreter](en-use-code-interpreter)
   - [Built-in Commands](en-use-command)
   - [Computer Use](en-use-computer)
