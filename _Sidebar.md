@@ -28,6 +28,7 @@
 - dev
   - [AstrBot 配置文件](zh-dev-astrbot-config)
   - [AstrBot HTTP API](zh-dev-openapi)
+  - [AstrBot 插件市场 JSON 规范](zh-dev-plugin-market-2026-06-27)
   - [开发一个平台适配器](zh-dev-plugin-platform-adapter)
   - [plugin](zh-dev-plugin)
   - [AI](zh-dev-star-guides-ai)
@@ -140,6 +141,7 @@
 - dev
   - [AstrBot Configuration File](en-dev-astrbot-config)
   - [AstrBot HTTP API](en-dev-openapi)
+  - [AstrBot Plugin Market JSON Specification](en-dev-plugin-market-2026-06-27)
   - [Developing a Platform Adapter](en-dev-plugin-platform-adapter)
   - [plugin](en-dev-plugin)
   - [AI](en-dev-star-guides-ai)
