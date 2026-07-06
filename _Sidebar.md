@@ -46,6 +46,7 @@
   - [发布插件到插件市场](zh-dev-star-plugin-publish)
   - [插件开发指南（旧）](zh-dev-star-plugin)
 - others
+  - [异常诊断](zh-others-diagnostics)
   - [自建 GitHub 加速服务](zh-others-github-proxy)
   - [IPv6支持](zh-others-ipv6)
   - [自行部署文转图服务](zh-others-self-host-t2i)
@@ -159,6 +160,7 @@
 - ospp
   - [开源之夏 2025](en-ospp-2025)
 - others
+  - [Diagnostics](en-others-diagnostics)
   - [Self-host the Text-to-Image Service](en-others-self-host-t2i)
 - platform
   - [Connect OneBot v11 Protocol Implementations](en-platform-aiocqhttp)
