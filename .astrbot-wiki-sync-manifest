@@ -18,6 +18,7 @@ en-deploy-astrbot-package.md
 en-deploy-astrbot-sys-pm.md
 en-deploy-when-deployed.md
 en-dev-astrbot-config.md
+en-dev-openapi-scopes.md
 en-dev-openapi.md
 en-dev-plugin-market-2026-06-27.md
 en-dev-plugin-market-index.md
@@ -120,6 +121,7 @@ zh-deploy-astrbot-rainyun.md
 zh-deploy-astrbot-sys-pm.md
 zh-deploy-when-deployed.md
 zh-dev-astrbot-config.md
+zh-dev-openapi-scopes.md
 zh-dev-openapi.md
 zh-dev-plugin-market-2026-06-27.md
 zh-dev-plugin-market-index.md

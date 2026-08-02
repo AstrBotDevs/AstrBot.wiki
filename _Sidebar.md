@@ -27,6 +27,7 @@
   - [支持我们](zh-deploy-when-deployed)
 - dev
   - [AstrBot 配置文件](zh-dev-astrbot-config)
+  - [API Scope 与接口对照](zh-dev-openapi-scopes)
   - [AstrBot HTTP API](zh-dev-openapi)
   - [AstrBot 插件市场 JSON 规范](zh-dev-plugin-market-2026-06-27)
   - [开发一个平台适配器](zh-dev-plugin-platform-adapter)
@@ -141,6 +142,7 @@
   - [Preface](en-deploy-when-deployed)
 - dev
   - [AstrBot Configuration File](en-dev-astrbot-config)
+  - [API Scope–Endpoint Reference](en-dev-openapi-scopes)
   - [AstrBot HTTP API](en-dev-openapi)
   - [AstrBot Plugin Market JSON Specification](en-dev-plugin-market-2026-06-27)
   - [Developing a Platform Adapter](en-dev-plugin-platform-adapter)
