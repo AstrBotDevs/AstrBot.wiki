@@ -107,7 +107,7 @@
   - [上下文压缩](zh-use-context-compress)
   - [自定义规则](zh-use-custom-rules)
   - [函数调用（Function-calling）](zh-use-function-calling)
-  - [AstrBot 知识库](zh-use-knowledge-base-old)
+  - [AstrBot 旧版知识库](zh-use-knowledge-base-old)
   - [AstrBot 知识库](zh-use-knowledge-base)
   - [MCP](zh-use-mcp)
   - [AstrBot Star](zh-use-plugin)
@@ -127,7 +127,7 @@
   - [FAQ](en-faq)
   - [👋 I'm AstrBot](en-what-is-astrbot)
 - config
-  - [配置自定义的模型参数](en-config-model-config)
+  - [Configure Custom Model Parameters](en-config-model-config)
 - deploy
   - [Deploy AstrBot on 1Panel](en-deploy-astrbot-1panel)
   - [Deploy AstrBot on BT Panel](en-deploy-astrbot-btpanel)
@@ -203,7 +203,7 @@
   - [dashscope](en-providers-dashscope)
   - [dify](en-providers-dify)
   - [Model input images in the local ProcessStage](en-providers-image-formats)
-  - [大语言模型提供商](en-providers-llm)
+  - [Large Language Model Providers](en-providers-llm)
   - [Connect MiraRouter](en-providers-mirarouter)
   - [NewAPI](en-providers-newapi)
   - [Connect PPIO Cloud](en-providers-ppio)
