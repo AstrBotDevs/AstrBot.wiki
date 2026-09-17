@@ -202,7 +202,7 @@
   - [coze](en-providers-coze)
   - [dashscope](en-providers-dashscope)
   - [dify](en-providers-dify)
-  - [Model input images in the local ProcessStage](en-providers-image-formats)
+  - [Model input images](en-providers-image-formats)
   - [Large Language Model Providers](en-providers-llm)
   - [Connect MiraRouter](en-providers-mirarouter)
   - [NewAPI](en-providers-newapi)
