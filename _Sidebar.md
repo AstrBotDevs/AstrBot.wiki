@@ -21,7 +21,7 @@
   - [使用 Kubernetes 部署 AstrBot](zh-deploy-astrbot-kubernetes)
   - [使用 AstrBot 启动器部署 AstrBot](zh-deploy-astrbot-launcher)
   - [其他部署方式](zh-deploy-astrbot-other-deployments)
-  - [包管理器部署（uv）](zh-deploy-astrbot-package)
+  - [脚本部署](zh-deploy-astrbot-package)
   - [通过 雨云 一键部署](zh-deploy-astrbot-rainyun)
   - [通过系统包管理器安装](zh-deploy-astrbot-sys-pm)
   - [支持我们](zh-deploy-when-deployed)
@@ -139,7 +139,7 @@
   - [Deploy AstrBot with Kubernetes](en-deploy-astrbot-kubernetes)
   - [Deploy AstrBot with AstrBot Launcher](en-deploy-astrbot-launcher)
   - [Other Deployments](en-deploy-astrbot-other-deployments)
-  - [Package Manager Deployment (uv)](en-deploy-astrbot-package)
+  - [Script Deployment](en-deploy-astrbot-package)
   - [Installation via System Package Manager](en-deploy-astrbot-sys-pm)
   - [Preface](en-deploy-when-deployed)
 - dev
