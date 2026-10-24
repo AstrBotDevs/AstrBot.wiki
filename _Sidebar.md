@@ -115,6 +115,8 @@
   - [SubAgent 编排 {#agent-handsoff-与-subagent}](zh-use-subagent)
   - [统一 Webhook 模式](zh-use-unified-webhook)
   - [网页搜索](zh-use-websearch)
+  - [DeepSeek Search API](zh-use-websearch-deepseek)
+  - [SerpApi](zh-use-websearch-serpapi)
   - [WebUI](zh-use-webui)
 
 ### English
@@ -230,4 +232,6 @@
   - [SubAgent Orchestration {#agent-handoff-and-subagent}](en-use-subagent)
   - [Unified Webhook Mode](en-use-unified-webhook)
   - [Web Search](en-use-websearch)
+  - [DeepSeek Search API](en-use-websearch-deepseek)
+  - [SerpApi](en-use-websearch-serpapi)
   - [WebUI](en-use-webui)
