@@ -9,6 +9,8 @@
 - community events
   - [开源之夏 2025](zh-community-events-ospp-2025)
   - [桐谷霁屿团队 x AstrBot 插件奖励活动](zh-community-events-tonggujiyu-astrbot-plugin-reward-program)
+- config
+  - [配置自定义模型参数](zh-config-model-config)
 - deploy
   - [在 1Panel 部署 AstrBot](zh-deploy-astrbot-1panel)
   - [在 宝塔面板 部署 AstrBot](zh-deploy-astrbot-btpanel)
