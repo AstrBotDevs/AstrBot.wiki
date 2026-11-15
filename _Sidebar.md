@@ -8,7 +8,6 @@
   - [👋 I'm AstrBot](zh-what-is-astrbot)
 - community events
   - [开源之夏 2025](zh-community-events-ospp-2025)
-  - [桐谷霁屿团队 x AstrBot 插件奖励活动](zh-community-events-tonggujiyu-astrbot-plugin-reward-program)
 - config
   - [配置自定义模型参数](zh-config-model-config)
 - deploy
@@ -35,6 +34,11 @@
   - [开发一个平台适配器](zh-dev-plugin-platform-adapter)
   - [plugin](zh-dev-plugin)
   - [AI](zh-dev-star-guides-ai)
+  - [Agent](zh-dev-star-guides-ai-agent)
+  - [会话与对话](zh-dev-star-guides-ai-conversations)
+  - [模型](zh-dev-star-guides-ai-models)
+  - [其他](zh-dev-star-guides-ai-other)
+  - [工具](zh-dev-star-guides-ai-tools)
   - [文转图](zh-dev-star-guides-html-to-pic)
   - [处理消息事件](zh-dev-star-guides-listen-message-event)
   - [杂项](zh-dev-star-guides-other)
@@ -156,6 +160,11 @@
   - [Developing a Platform Adapter](en-dev-plugin-platform-adapter)
   - [plugin](en-dev-plugin)
   - [AI](en-dev-star-guides-ai)
+  - [Agents](en-dev-star-guides-ai-agent)
+  - [Sessions and Conversations](en-dev-star-guides-ai-conversations)
+  - [Models](en-dev-star-guides-ai-models)
+  - [Other APIs](en-dev-star-guides-ai-other)
+  - [Tools](en-dev-star-guides-ai-tools)
   - [Text to Image](en-dev-star-guides-html-to-pic)
   - [Handling Message Events](en-dev-star-guides-listen-message-event)
   - [Plugin Configuration](en-dev-star-guides-plugin-config)

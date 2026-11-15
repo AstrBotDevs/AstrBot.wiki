@@ -24,6 +24,11 @@ en-dev-plugin-market-2026-06-27.md
 en-dev-plugin-market-index.md
 en-dev-plugin-platform-adapter.md
 en-dev-plugin.md
+en-dev-star-guides-ai-agent.md
+en-dev-star-guides-ai-conversations.md
+en-dev-star-guides-ai-models.md
+en-dev-star-guides-ai-other.md
+en-dev-star-guides-ai-tools.md
 en-dev-star-guides-ai.md
 en-dev-star-guides-html-to-pic.md
 en-dev-star-guides-listen-message-event.md
@@ -109,7 +114,6 @@ en-use-websearch.md
 en-use-webui.md
 en-what-is-astrbot.md
 zh-community-events-ospp-2025.md
-zh-community-events-tonggujiyu-astrbot-plugin-reward-program.md
 zh-community.md
 zh-config-model-config.md
 zh-deploy-astrbot-1panel.md
@@ -134,6 +138,11 @@ zh-dev-plugin-market-2026-06-27.md
 zh-dev-plugin-market-index.md
 zh-dev-plugin-platform-adapter.md
 zh-dev-plugin.md
+zh-dev-star-guides-ai-agent.md
+zh-dev-star-guides-ai-conversations.md
+zh-dev-star-guides-ai-models.md
+zh-dev-star-guides-ai-other.md
+zh-dev-star-guides-ai-tools.md
 zh-dev-star-guides-ai.md
 zh-dev-star-guides-html-to-pic.md
 zh-dev-star-guides-listen-message-event.md
