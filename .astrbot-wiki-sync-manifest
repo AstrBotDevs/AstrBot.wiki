@@ -73,6 +73,8 @@ en-providers-agent-runners.md
 en-providers-aihubmix.md
 en-providers-coze.md
 en-providers-dashscope.md
+en-providers-deepseek-stt.md
+en-providers-deepseek-tts.md
 en-providers-dify.md
 en-providers-image-formats.md
 en-providers-llm.md
@@ -184,6 +186,8 @@ zh-providers-agent-runners.md
 zh-providers-aihubmix.md
 zh-providers-coze.md
 zh-providers-dashscope.md
+zh-providers-deepseek-stt.md
+zh-providers-deepseek-tts.md
 zh-providers-dify.md
 zh-providers-image-formats.md
 zh-providers-llm.md
