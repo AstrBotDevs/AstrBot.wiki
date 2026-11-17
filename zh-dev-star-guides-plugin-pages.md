@@ -40,5 +40,6 @@ onMounted(() => {
 
 - [独立插件页面](zh-dev-star-guides-plugin-views-plugin-page)
 - [消息交互组件](zh-dev-star-guides-plugin-views-chat-message)
+- [工作台页面](zh-dev-star-guides-plugin-views-workbench)
 - [共享 Bridge API](zh-dev-star-guides-plugin-views-bridge)
 - [后端 Web API](zh-dev-star-guides-plugin-views-web-api)

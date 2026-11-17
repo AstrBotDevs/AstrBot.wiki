@@ -40,5 +40,6 @@ The content is now organized under [Plugin views](en-dev-star-guides-plugin-view
 
 - [Standalone plugin page](en-dev-star-guides-plugin-views-plugin-page)
 - [Interactive message component](en-dev-star-guides-plugin-views-chat-message)
+- [Workbench page](en-dev-star-guides-plugin-views-workbench)
 - [Shared Bridge API](en-dev-star-guides-plugin-views-bridge)
 - [Backend Web APIs](en-dev-star-guides-plugin-views-web-api)
