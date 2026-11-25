@@ -6,4 +6,5 @@
 
 | 版本 | Schema Version | 状态 |
 | --- | --- | --- |
-| [2026-06-27](zh-dev-plugin-market-2026-06-27) | `1` | 当前 |
+| [2026-11-25](zh-dev-plugin-market-2026-11-25) | `1` | 当前 |
+| [2026-06-27](zh-dev-plugin-market-2026-06-27) | `1` | 历史 |
