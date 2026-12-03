@@ -46,6 +46,9 @@ repo: https://github.com/your-name/repo      # Plugin repository URL
 # support_platforms:                         # (Optional) Supported platform adapter list
 #   - aiocqhttp
 #   - qq_official
+# views:                                    # (Optional) Plugin view declarations
+#   - name: dashboard                       # Matches views/dashboard/index.html
+#     title: Plugin Dashboard               # WebUI sidebar label
 # social_link: https://github.com/your-web   # (Optional) Your personal website, GitHub profile, etc.
 # tags:                                      # (Optional) Tag list for marketplace search
   # - example
@@ -54,6 +57,8 @@ repo: https://github.com/your-name/repo      # Plugin repository URL
 [Supported platform adapters](en-dev-star-plugin-new#declare-supported-platforms-optional)
 
 [Recommended marketplace categories](en-dev-star-plugin-new#recommended-marketplace-categories)
+
+[View declarations and titles for standalone plugin pages](en-dev-star-guides-plugin-views-plugin-page#register-the-page)
 
 ::: warning Size Limit
 The plugin zip package submitted to the marketplace **must not exceed 16MB**.
