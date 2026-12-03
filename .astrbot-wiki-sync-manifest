@@ -16,6 +16,7 @@ en-deploy-astrbot-launcher.md
 en-deploy-astrbot-other-deployments.md
 en-deploy-astrbot-package.md
 en-deploy-astrbot-sys-pm.md
+en-deploy-update.md
 en-deploy-when-deployed.md
 en-dev-astrbot-config.md
 en-dev-openapi-scopes.md
@@ -137,6 +138,7 @@ zh-deploy-astrbot-other-deployments.md
 zh-deploy-astrbot-package.md
 zh-deploy-astrbot-rainyun.md
 zh-deploy-astrbot-sys-pm.md
+zh-deploy-update.md
 zh-deploy-when-deployed.md
 zh-dev-astrbot-config.md
 zh-dev-openapi-scopes.md

@@ -25,6 +25,7 @@
   - [脚本部署](zh-deploy-astrbot-package)
   - [通过 雨云 一键部署](zh-deploy-astrbot-rainyun)
   - [通过系统包管理器安装](zh-deploy-astrbot-sys-pm)
+  - [更新项目](zh-deploy-update)
   - [支持我们](zh-deploy-when-deployed)
 - dev
   - [AstrBot 配置文件](zh-dev-astrbot-config)
@@ -158,6 +159,7 @@
   - [Other Deployments](en-deploy-astrbot-other-deployments)
   - [Script Deployment](en-deploy-astrbot-package)
   - [Installation via System Package Manager](en-deploy-astrbot-sys-pm)
+  - [Update AstrBot](en-deploy-update)
   - [Preface](en-deploy-when-deployed)
 - dev
   - [AstrBot Configuration File](en-dev-astrbot-config)
