@@ -40,6 +40,7 @@
   - [会话与对话](zh-dev-star-guides-ai-conversations)
   - [模型](zh-dev-star-guides-ai-models)
   - [其他](zh-dev-star-guides-ai-other)
+  - [Skill](zh-dev-star-guides-ai-skill)
   - [工具](zh-dev-star-guides-ai-tools)
   - [文档已调整](zh-dev-star-guides-chatui-views)
   - [文转图](zh-dev-star-guides-html-to-pic)
@@ -59,7 +60,7 @@
   - [插件存储](zh-dev-star-guides-storage)
   - [AstrBot 插件开发指南 🌠](zh-dev-star-plugin-new)
   - [发布插件到插件市场](zh-dev-star-plugin-publish)
-  - [插件开发指南（旧）](zh-dev-star-plugin)
+  - [plugin](zh-dev-star-plugin)
 - others
   - [异常诊断](zh-others-diagnostics)
   - [自建 GitHub 加速服务](zh-others-github-proxy)
@@ -174,6 +175,7 @@
   - [Sessions and Conversations](en-dev-star-guides-ai-conversations)
   - [Models](en-dev-star-guides-ai-models)
   - [Other APIs](en-dev-star-guides-ai-other)
+  - [Skill](en-dev-star-guides-ai-skill)
   - [Tools](en-dev-star-guides-ai-tools)
   - [Documentation moved](en-dev-star-guides-chatui-views)
   - [Text to Image](en-dev-star-guides-html-to-pic)
@@ -192,6 +194,7 @@
   - [Plugin Storage](en-dev-star-guides-storage)
   - [AstrBot Plugin Development Guide 🌠](en-dev-star-plugin-new)
   - [Publishing Plugins to the Plugin Marketplace](en-dev-star-plugin-publish)
+  - [plugin](en-dev-star-plugin)
 - ospp
   - [开源之夏 2025](en-ospp-2025)
 - others

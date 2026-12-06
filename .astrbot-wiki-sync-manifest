@@ -30,6 +30,7 @@ en-dev-star-guides-ai-agent.md
 en-dev-star-guides-ai-conversations.md
 en-dev-star-guides-ai-models.md
 en-dev-star-guides-ai-other.md
+en-dev-star-guides-ai-skill.md
 en-dev-star-guides-ai-tools.md
 en-dev-star-guides-ai.md
 en-dev-star-guides-chatui-views.md
@@ -50,6 +51,7 @@ en-dev-star-guides-simple.md
 en-dev-star-guides-storage.md
 en-dev-star-plugin-new.md
 en-dev-star-plugin-publish.md
+en-dev-star-plugin.md
 en-faq.md
 en-index.md
 en-ospp-2025.md
@@ -153,6 +155,7 @@ zh-dev-star-guides-ai-agent.md
 zh-dev-star-guides-ai-conversations.md
 zh-dev-star-guides-ai-models.md
 zh-dev-star-guides-ai-other.md
+zh-dev-star-guides-ai-skill.md
 zh-dev-star-guides-ai-tools.md
 zh-dev-star-guides-ai.md
 zh-dev-star-guides-chatui-views.md
