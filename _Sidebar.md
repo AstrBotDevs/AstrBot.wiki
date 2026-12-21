@@ -162,7 +162,7 @@
   - [Script Deployment](en-deploy-astrbot-package)
   - [Installation via System Package Manager](en-deploy-astrbot-sys-pm)
   - [Update AstrBot](en-deploy-update)
-  - [Preface](en-deploy-when-deployed)
+  - [Support Us](en-deploy-when-deployed)
 - dev
   - [AstrBot Configuration File](en-dev-astrbot-config)
   - [API Scope–Endpoint Reference](en-dev-openapi-scopes)
@@ -184,7 +184,7 @@
   - [Plugin Configuration](en-dev-star-guides-plugin-config)
   - [Plugin Internationalization](en-dev-star-guides-plugin-i18n)
   - [Documentation moved](en-dev-star-guides-plugin-pages)
-  - [Inter-plugin service calls](en-dev-star-guides-plugin-services)
+  - [Inter-plugin service calls <Badge type="warning" text="beta" />](en-dev-star-guides-plugin-services)
   - [Shared Bridge API](en-dev-star-guides-plugin-views-bridge)
   - [Interactive message component](en-dev-star-guides-plugin-views-chat-message)
   - [Standalone plugin page](en-dev-star-guides-plugin-views-plugin-page)
@@ -253,7 +253,6 @@
 - use
   - [Agent Execution Mode {#agent-runner}](en-use-agent-runner)
   - [Agent Sandbox Environment](en-use-astrbot-agent-sandbox)
-  - [astrbot sandbox](en-use-astrbot-sandbox)
   - [AstrBot CLI {#cli-commands}](en-use-cli)
   - [Docker-based Code Interpreter](en-use-code-interpreter)
   - [Built-in Commands](en-use-command)

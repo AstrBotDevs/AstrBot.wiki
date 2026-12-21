@@ -39,3 +39,13 @@ Using DeepSeek as an example, assuming you have registered and logged in to a De
 > Introduced in v4.13.0.
 
 You can use environment variables to load provider API keys. In the provider configuration page, set the API Key field to `$ENV_VARIABLE_NAME`, for example: `$DEEPSEEK_API_KEY`.
+
+## Other Model Types
+
+In addition to chat models, you can add other model types under **Providers** in the WebUI:
+
+- **Decision**: Used for quick yes/no, multiple-choice, or rating decisions (configure under **Providers → Decision**).
+- **Speech Recognition and Synthesis (STT / TTS)**: Lets the bot understand voice messages or reply with speech (such as [DeepSeek STT](en-providers-deepseek-stt), [DeepSeek TTS](en-providers-deepseek-tts), Whisper, Gemini, FishAudio, DashScope, and StepFun).
+- **Embedding and Rerank**: Mainly used for Knowledge Base search; configure them in their respective tabs.
+
+Related guides: [Custom LLM Integration](en-providers-llm), [Configure Custom Model Parameters](en-config-model-config), and [Model input images](en-providers-image-formats).
