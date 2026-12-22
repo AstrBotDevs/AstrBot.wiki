@@ -124,7 +124,6 @@
   - [computer](zh-use-computer)
   - [上下文压缩](zh-use-context-compress)
   - [会话配置映射（原自定义规则）](zh-use-custom-rules)
-  - [AstrBot 旧版知识库](zh-use-knowledge-base-old)
   - [AstrBot 知识库](zh-use-knowledge-base)
   - [MCP](zh-use-mcp)
   - [AstrBot 插件 {#astrbot-star}](zh-use-plugin)
